@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A",
+    "connected": 1,
+    "cached": 1,
+    "message": "Current"
+  },
+  {
+    "id": "B",
+    "connected": 0,
+    "cached": 1,
+    "message": "Saved"
+  },
+  {
+    "id": "C",
+    "connected": 0,
+    "cached": 0,
+    "message": "Blank"
+  },
+  {
+    "id": "D",
+    "connected": 0,
+    "cached": 0,
+    "message": "Help"
+  }
+]
