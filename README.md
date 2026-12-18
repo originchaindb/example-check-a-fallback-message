@@ -1,6 +1,6 @@
 # Check a fallback message
 
-**Digital signage** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4006) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-a-fallback-message)
+**Digital signage** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4006)
 
 **What does the visitor see if the network drops?** An information screen needs a useful response even if the assistant is unavailable. A saved message or a help sign can keep someone from staring at a blank panel.
 
